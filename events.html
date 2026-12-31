@@ -9,11 +9,13 @@
         name="viewport"
         content="width=device-width, initial-scale=1.0"
     >
+
     <link
         rel="icon"
         type="image/png"
         href="images/embelm.png"
     >
+
     <title>நிகழ்வுகள் · தென்றல் தமிழ்மன்றம்</title>
 
 
@@ -1001,42 +1003,22 @@
 
 
         /* =========================================================
-           EVENT CARDS
+           NO EVENTS CARD
         ========================================================= */
 
-        .event-cards {
-
-            margin-top:
-                clamp(45px, 5vw, 78px);
-
-            display:
-                grid;
-
-            grid-template-columns:
-                repeat(
-                    auto-fit,
-                    minmax(
-                        min(100%, 300px),
-                        1fr
-                    )
-                );
-
-            gap:
-                clamp(16px, 1.5vw, 24px);
-
-        }
-
-
-        .event-card {
+        .no-events-card {
 
             position:
                 relative;
 
+            margin-top:
+                clamp(45px, 5vw, 78px);
+
             min-height:
-                clamp(350px, 30vw, 470px);
+                clamp(280px, 25vw, 390px);
 
             padding:
-                clamp(25px, 2.5vw, 38px);
+                clamp(28px, 3vw, 48px);
 
             display:
                 flex;
@@ -1044,59 +1026,17 @@
             flex-direction:
                 column;
 
+            align-items:
+                flex-start;
+
             justify-content:
-                space-between;
+                center;
 
             overflow:
                 hidden;
 
             border-radius:
                 5px;
-
-            color:
-                white;
-
-            box-shadow:
-                0 18px 45px
-                rgba(67, 39, 29, 0.18);
-
-            transition:
-                transform 0.35s ease,
-                box-shadow 0.35s ease;
-
-        }
-
-
-        .event-card:hover {
-
-            transform:
-                translateY(-8px);
-
-            box-shadow:
-                0 28px 55px
-                rgba(67, 39, 29, 0.25);
-
-        }
-
-
-        /* =========================================================
-           CARD BACKGROUNDS
-        ========================================================= */
-
-        .event-card:nth-child(1) {
-
-            background:
-                linear-gradient(
-                    145deg,
-                    #7d321c 0%,
-                    #b94d17 55%,
-                    #d86d27 100%
-                );
-
-        }
-
-
-        .event-card:nth-child(2) {
 
             background:
                 linear-gradient(
@@ -1106,27 +1046,17 @@
                     #956047 100%
                 );
 
-        }
+            color:
+                white;
 
-
-        .event-card:nth-child(3) {
-
-            background:
-                linear-gradient(
-                    145deg,
-                    #72530d 0%,
-                    #a97a1e 55%,
-                    #c99732 100%
-                );
+            box-shadow:
+                0 18px 45px
+                rgba(67, 39, 29, 0.18);
 
         }
 
 
-        /* =========================================================
-           CARD DECORATION
-        ========================================================= */
-
-        .event-card::before {
+        .no-events-card::before {
 
             content:
                 "";
@@ -1135,20 +1065,20 @@
                 absolute;
 
             width:
-                clamp(200px, 18vw, 280px);
+                clamp(220px, 22vw, 340px);
 
             height:
-                clamp(200px, 18vw, 280px);
+                clamp(220px, 22vw, 340px);
 
             right:
-                clamp(-110px, -7vw, -80px);
+                clamp(-140px, -8vw, -90px);
 
             bottom:
-                clamp(-110px, -7vw, -80px);
+                clamp(-140px, -8vw, -90px);
 
             border:
                 1px solid
-                rgba(255,255,255,0.28);
+                rgba(255,255,255,0.25);
 
             border-radius:
                 50%;
@@ -1156,7 +1086,7 @@
         }
 
 
-        .event-card::after {
+        .no-events-card::after {
 
             content:
                 "தமிழ்";
@@ -1165,10 +1095,10 @@
                 absolute;
 
             right:
-                -18px;
+                clamp(-15px, -1vw, -5px);
 
             bottom:
-                15px;
+                clamp(15px, 2vw, 30px);
 
             font-family:
                 "Noto Serif Tamil",
@@ -1177,13 +1107,13 @@
                 serif;
 
             font-size:
-                clamp(65px, 7vw, 95px);
+                clamp(70px, 8vw, 115px);
 
             font-weight:
                 700;
 
             color:
-                rgba(255,255,255,0.08);
+                rgba(255,255,255,0.07);
 
             transform:
                 rotate(-8deg);
@@ -1194,7 +1124,7 @@
         }
 
 
-        .event-card-content {
+        .no-events-content {
 
             position:
                 relative;
@@ -1202,10 +1132,13 @@
             z-index:
                 2;
 
+            width:
+                min(680px, 100%);
+
         }
 
 
-        .event-date {
+        .no-events-label {
 
             display:
                 inline-block;
@@ -1235,10 +1168,7 @@
         }
 
 
-        .event-card h3 {
-
-            width:
-                min(350px, 100%);
+        .no-events-card h3 {
 
             font-family:
                 Georgia,
@@ -1247,9 +1177,9 @@
 
             font-size:
                 clamp(
-                    27px,
-                    2.5vw,
-                    43px
+                    30px,
+                    3vw,
+                    48px
                 );
 
             font-weight:
@@ -1264,10 +1194,10 @@
         }
 
 
-        .event-card-description {
+        .no-events-description {
 
             width:
-                min(340px, 100%);
+                min(600px, 100%);
 
             margin-top:
                 18px;
@@ -1288,7 +1218,219 @@
         }
 
 
-        .event-card-bottom {
+        /* =========================================================
+           ARCHIVE SECTION
+        ========================================================= */
+
+        .archive-section {
+
+            position:
+                relative;
+
+            padding:
+                var(--section-space)
+                0;
+
+            background:
+                rgba(255, 248, 233, 0.92);
+
+            border-top:
+                1px solid
+                var(--line);
+
+        }
+
+
+        .archive-heading {
+
+            width:
+                min(850px, 100%);
+
+            font-family:
+                Georgia,
+                "Times New Roman",
+                serif;
+
+            font-size:
+                clamp(
+                    40px,
+                    5vw,
+                    76px
+                );
+
+            font-weight:
+                400;
+
+            line-height:
+                1;
+
+            color:
+                var(--brown);
+
+        }
+
+
+        .archive-description {
+
+            width:
+                min(620px, 100%);
+
+            margin-top:
+                clamp(20px, 2vw, 28px);
+
+            font-size:
+                clamp(13px, 1vw, 16px);
+
+            line-height:
+                1.9;
+
+            color:
+                var(--brown-soft);
+
+        }
+
+
+        /* =========================================================
+           ARCHIVE CARD
+        ========================================================= */
+
+        .archive-card-wrap {
+
+            margin-top:
+                clamp(45px, 5vw, 78px);
+
+        }
+
+
+        .archive-card {
+
+            position:
+                relative;
+
+            min-height:
+                clamp(330px, 28vw, 450px);
+
+            padding:
+                clamp(27px, 3vw, 45px);
+
+            display:
+                flex;
+
+            flex-direction:
+                column;
+
+            justify-content:
+                space-between;
+
+            overflow:
+                hidden;
+
+            border-radius:
+                5px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #72530d 0%,
+                    #a97a1e 55%,
+                    #c99732 100%
+                );
+
+            color:
+                white;
+
+            box-shadow:
+                0 18px 45px
+                rgba(67, 39, 29, 0.18);
+
+            transition:
+                transform 0.35s ease,
+                box-shadow 0.35s ease;
+
+        }
+
+
+        .archive-card:hover {
+
+            transform:
+                translateY(-8px);
+
+            box-shadow:
+                0 28px 55px
+                rgba(67, 39, 29, 0.25);
+
+        }
+
+
+        .archive-card::before {
+
+            content:
+                "";
+
+            position:
+                absolute;
+
+            width:
+                clamp(220px, 20vw, 310px);
+
+            height:
+                clamp(220px, 20vw, 310px);
+
+            right:
+                clamp(-120px, -8vw, -90px);
+
+            bottom:
+                clamp(-120px, -8vw, -90px);
+
+            border:
+                1px solid
+                rgba(255,255,255,0.28);
+
+            border-radius:
+                50%;
+
+        }
+
+
+        .archive-card::after {
+
+            content:
+                "நினைவு";
+
+            position:
+                absolute;
+
+            right:
+                -18px;
+
+            bottom:
+                12px;
+
+            font-family:
+                "Noto Serif Tamil",
+                "Noto Sans Tamil",
+                Latha,
+                serif;
+
+            font-size:
+                clamp(60px, 7vw, 100px);
+
+            font-weight:
+                700;
+
+            color:
+                rgba(255,255,255,0.08);
+
+            transform:
+                rotate(-8deg);
+
+            pointer-events:
+                none;
+
+        }
+
+
+        .archive-card-content {
 
             position:
                 relative;
@@ -1299,7 +1441,113 @@
         }
 
 
-        .event-type {
+        .archive-label {
+
+            display:
+                inline-block;
+
+            padding-bottom:
+                9px;
+
+            margin-bottom:
+                clamp(18px, 2vw, 26px);
+
+            border-bottom:
+                1px solid
+                rgba(255,255,255,0.45);
+
+            font-size:
+                clamp(8px, 0.65vw, 10px);
+
+            letter-spacing:
+                0.18em;
+
+            text-transform:
+                uppercase;
+
+            font-weight:
+                700;
+
+        }
+
+
+        .archive-card h3 {
+
+            font-family:
+                Georgia,
+                "Times New Roman",
+                serif;
+
+            font-size:
+                clamp(
+                    30px,
+                    3vw,
+                    48px
+                );
+
+            font-weight:
+                400;
+
+            line-height:
+                1.08;
+
+            letter-spacing:
+                -0.025em;
+
+        }
+
+
+        .archive-card-description {
+
+            width:
+                min(600px, 100%);
+
+            margin-top:
+                18px;
+
+            font-family:
+                Arial,
+                sans-serif;
+
+            font-size:
+                clamp(12px, 0.9vw, 14px);
+
+            line-height:
+                1.75;
+
+            opacity:
+                0.90;
+
+        }
+
+
+        .archive-card-bottom {
+
+            position:
+                relative;
+
+            z-index:
+                2;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                space-between;
+
+            gap:
+                18px;
+
+            flex-wrap:
+                wrap;
+
+        }
+
+
+        .archive-type {
 
             display:
                 inline-block;
@@ -1325,6 +1573,74 @@
 
             font-weight:
                 700;
+
+        }
+
+
+        .archive-link {
+
+            display:
+                inline-flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            min-height:
+                40px;
+
+            padding:
+                9px 15px;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.55);
+
+            border-radius:
+                4px;
+
+            font-family:
+                Arial,
+                sans-serif;
+
+            font-size:
+                10px;
+
+            font-weight:
+                700;
+
+            letter-spacing:
+                0.08em;
+
+            text-transform:
+                uppercase;
+
+            color:
+                white;
+
+            background:
+                rgba(255,255,255,0.06);
+
+            transition:
+                background 0.25s ease,
+                color 0.25s ease,
+                border-color 0.25s ease;
+
+        }
+
+
+        .archive-link:hover {
+
+            background:
+                white;
+
+            color:
+                var(--brown);
+
+            border-color:
+                white;
 
         }
 
@@ -1415,25 +1731,6 @@
 
                 --page-pad:
                     clamp(20px, 4vw, 40px);
-
-            }
-
-
-            .event-cards {
-
-                grid-template-columns:
-                    repeat(
-                        2,
-                        minmax(0, 1fr)
-                    );
-
-            }
-
-
-            .event-card:last-child {
-
-                grid-column:
-                    1 / -1;
 
             }
 
@@ -1558,7 +1855,8 @@
             }
 
 
-            .events-section {
+            .events-section,
+            .archive-section {
 
                 padding:
                     80px 0;
@@ -1566,34 +1864,31 @@
             }
 
 
-            .event-cards {
-
-                grid-template-columns:
-                    1fr;
-
-            }
-
-
-            .event-card:last-child {
-
-                grid-column:
-                    auto;
-
-            }
-
-
-            .event-card {
+            .no-events-card {
 
                 min-height:
-                    340px;
-
-                padding:
-                    27px;
+                    330px;
 
             }
 
 
-            .event-card h3 {
+            .no-events-card h3 {
+
+                font-size:
+                    31px;
+
+            }
+
+
+            .archive-card {
+
+                min-height:
+                    350px;
+
+            }
+
+
+            .archive-card h3 {
 
                 font-size:
                     31px;
@@ -1739,7 +2034,8 @@
             }
 
 
-            .events-heading {
+            .events-heading,
+            .archive-heading {
 
                 font-size:
                     39px;
@@ -1747,7 +2043,8 @@
             }
 
 
-            .events-description {
+            .events-description,
+            .archive-description {
 
                 font-size:
                     13px;
@@ -1755,7 +2052,7 @@
             }
 
 
-            .event-card {
+            .no-events-card {
 
                 min-height:
                     320px;
@@ -1766,7 +2063,7 @@
             }
 
 
-            .event-card h3 {
+            .no-events-card h3 {
 
                 font-size:
                     28px;
@@ -1774,10 +2071,56 @@
             }
 
 
-            .event-card-description {
+            .no-events-description {
 
                 font-size:
                     12px;
+
+            }
+
+
+            .archive-card {
+
+                min-height:
+                    320px;
+
+                padding:
+                    24px;
+
+            }
+
+
+            .archive-card h3 {
+
+                font-size:
+                    28px;
+
+            }
+
+
+            .archive-card-description {
+
+                font-size:
+                    12px;
+
+            }
+
+
+            .archive-card-bottom {
+
+                align-items:
+                    flex-start;
+
+                flex-direction:
+                    column;
+
+            }
+
+
+            .archive-link {
+
+                width:
+                    100%;
 
             }
 
@@ -1832,26 +2175,8 @@
             }
 
 
-            .event-cards {
-
-                grid-template-columns:
-                    repeat(
-                        3,
-                        minmax(0, 1fr)
-                    );
-
-            }
-
-
-            .event-card {
-
-                min-height:
-                    500px;
-
-            }
-
-
-            .events-heading {
+            .events-heading,
+            .archive-heading {
 
                 font-size:
                     clamp(
@@ -1859,6 +2184,22 @@
                         4vw,
                         82px
                     );
+
+            }
+
+
+            .no-events-card {
+
+                min-height:
+                    450px;
+
+            }
+
+
+            .archive-card {
+
+                min-height:
+                    500px;
 
             }
 
@@ -1954,7 +2295,7 @@
             }
 
 
-            .event-card {
+            .no-events-card {
 
                 min-height:
                     560px;
@@ -1965,7 +2306,7 @@
             }
 
 
-            .event-card h3 {
+            .no-events-card h3 {
 
                 font-size:
                     clamp(
@@ -1977,7 +2318,38 @@
             }
 
 
-            .event-card-description {
+            .no-events-description {
+
+                font-size:
+                    15px;
+
+            }
+
+
+            .archive-card {
+
+                min-height:
+                    560px;
+
+                padding:
+                    48px;
+
+            }
+
+
+            .archive-card h3 {
+
+                font-size:
+                    clamp(
+                        38px,
+                        2.3vw,
+                        52px
+                    );
+
+            }
+
+
+            .archive-card-description {
 
                 font-size:
                     15px;
@@ -1993,7 +2365,8 @@
 
         @media (hover: none) {
 
-            .event-card:hover {
+            .no-events-card:hover,
+            .archive-card:hover {
 
                 transform:
                     none;
@@ -2037,10 +2410,12 @@
             }
 
 
-            .event-card,
+            .no-events-card,
+            .archive-card,
             .nav-links a,
             .lang-btn,
-            .hamburger span {
+            .hamburger span,
+            .archive-link {
 
                 transition:
                     none;
@@ -2049,37 +2424,263 @@
 
         }
 
-    
-/* ACTIVE COMPETITIONS — native 4:5 posters */
-.active-events { padding: var(--section-space) var(--page-pad); background: var(--paper); }
-.active-events .events-inner { max-width: var(--max-width); margin: auto; }
-.active-events-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(20px,4vw,48px); max-width:820px; margin:40px auto 0; }
-.active-status { display:inline-block; width:9px; height:9px; border-radius:50%; background:#38854b; margin-right:8px; }
-.poster-card { position:relative; width:100%; aspect-ratio:4 / 5; perspective:1600px; }
-.poster-card-inner { position:absolute; inset:0; transform-style:preserve-3d; transition:transform .75s cubic-bezier(.2,.7,.2,1); }
-.poster-card.is-flipped .poster-card-inner { transform:rotateY(180deg); }
-.poster-face { position:absolute; inset:0; border-radius:14px; backface-visibility:hidden; -webkit-backface-visibility:hidden; overflow:hidden; box-shadow:0 12px 32px #43271d26; }
-.poster-front { display:block; width:100%; border:0; padding:0; background:var(--cream); cursor:pointer; font:inherit; }
-.poster-front img { display:block; width:100%; height:100%; object-fit:contain; position:relative; }
-.poster-fallback { position:absolute; inset:0; display:grid; place-content:center; text-align:center; color:var(--brown); padding:20px; }
-.poster-back { transform:rotateY(180deg); background:var(--brown-deep); color:var(--cream); border:1px solid var(--gold); overflow:auto; }
-.poster-back-content { min-height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:10px; padding:clamp(14px,2.5vw,28px); }
-.competition-label { color:#e8bd70; font-size:11px; letter-spacing:.08em; }
-.competition-title { font-size:clamp(16px,2vw,24px); line-height:1.35; }
-.competition-description { font-size:clamp(12px,1.2vw,14px); line-height:1.55; }
-.competition-prizes { display:flex; gap:24px; justify-content:center; width:100%; border-block:1px solid #c9973266; padding:9px 0; }
-.competition-prizes div { display:flex; flex-direction:column; gap:2px; font-size:11px; }
-.prize-amount { color:#e8bd70; font-size:24px; font-weight:700; }
-.competition-dates { font-size:12px; line-height:1.55; }
-.competition-register { display:block; width:100%; padding:10px 12px; border-radius:6px; background:var(--orange); color:#241610; font-weight:700; text-decoration:none; }
-.registration-note { font-size:11px; opacity:.85; }
-.poster-back-button { border:0; background:transparent; color:#e8bd70; cursor:pointer; font:inherit; font-size:12px; padding:4px; text-decoration:underline; }
-.poster-hint { text-align:center; color:var(--brown-soft); font-size:12px; margin-top:12px; }
-.poster-front:focus-visible,.poster-back-button:focus-visible,.competition-register:focus-visible { outline:3px solid var(--gold); outline-offset:-4px; }
-@media(max-width:700px) { .active-events-grid { grid-template-columns:1fr; max-width:400px; } }
-@media(prefers-reduced-motion:reduce) { .poster-card-inner { transition:none; } }
 
-</style>
+        /* PONGAL 2027 — scoped additions; original page styles remain unchanged. */
+        .pongal-event-card { isolation:isolate; transition:box-shadow .35s,transform .35s; text-align:left; background:linear-gradient(135deg,#39251e,#5d3525 65%,#79482d); }
+        .pongal-event-card::before,.pongal-event-card::after { content:none; }
+        .pongal-event-card .no-events-content { width:min(680px, 100%); pointer-events:none; }
+        .pongal-event-card h3 { text-wrap:balance; color:#fff3df; }
+        .pongal-event-card .no-events-label { color:#f2d3a0; }
+        .pongal-card-art { position:absolute; top:0; right:0; width:67%; height:100%; z-index:0; pointer-events:none; filter:blur(2.6px); opacity:.83; transform:scale(1.035); transition:filter .65s, transform .8s,opacity .65s; }
+        .pongal-event-card::before { content:""; inset:0; width:auto; height:auto; border:0; border-radius:0; z-index:1; background:linear-gradient(90deg,#3a261fee 4%,#3c271fec 24%,#3c271fbe 45%,#3c271f13 83%); pointer-events:none; }
+        .pongal-card-cta { display:inline-flex; gap:14px; align-items:center; margin-top:25px; color:#f5d5a0; font-size:12px; letter-spacing:.025em; font-weight:500; }
+        .pongal-arrow { font-size:20px; transition:transform .35s; }
+        .pongal-open { appearance:none; position:absolute; inset:0; width:100%; height:100%; z-index:3; cursor:pointer; border:0; border-radius:inherit; background:transparent; }
+        .pongal-open:focus-visible { outline:2px solid #f8d498;outline-offset:-6px; }
+        @media(hover:hover) {
+          .pongal-event-card:hover { transform:translateY(-3px); box-shadow:0 24px 55px rgba(67,39,29,.24); }
+          .pongal-event-card:hover .pongal-card-art { filter:blur(1px); transform:scale(1.055); opacity:1; }
+          .pongal-event-card:hover .pongal-arrow { transform:translateX(5px); }
+        }
+        .pongal-dialog { position:fixed; inset:0; width:100%; height:100%; max-width:none; max-height:none; margin:0; padding:0; border:0; color:#fae9c8; background:#39231c; overflow:hidden; }
+        .pongal-dialog::backdrop { background:rgba(27,16,12,.8); }
+        .pongal-scroll { height:100%; width:100%; overflow:auto; overscroll-behavior:contain; }
+        .pongal-stage { position:relative; isolation:isolate; min-height:max(680px,100dvh); display:flex; align-items:flex-start; justify-content:center; overflow:hidden; background:radial-gradient(ellipse at 50% 40%,#613c28 0%,#43281f 49%,#281a17 100%); }
+        .pongal-poster-art { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:-2; }
+        .pongal-portrait { display:none; }
+        .pongal-stage::after { content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; background:radial-gradient(ellipse at 50% 35%,rgba(53,28,19,.53) 0%,rgba(53,28,19,.24) 29%,transparent 58%); }
+        .pongal-close { position:absolute; top:max(22px,env(safe-area-inset-top)); right:max(22px,env(safe-area-inset-right)); border:1px solid #d7b27980; width:44px; height:44px; display:grid; place-items:center; color:#ffecd0; border-radius:50%; cursor:pointer; background:#3a241ce8; z-index:5; transition:background .25s,transform .25s; }
+        .pongal-close svg { width:23px; height:23px; }
+        .pongal-close:hover { background:#785039; transform:rotate(8deg); }
+        .pongal-close:focus-visible { outline:2px solid #f4d59c; outline-offset:4px; }
+        .pongal-poster-copy { --poster-scale:1; width:min(78%,940px); text-align:center; display:flex; flex-direction:column; align-items:center; padding-top:clamp(78px,10.5dvh,114px); padding-bottom:clamp(160px,22dvh,240px); }
+        .pongal-credit { display:grid; gap:7px; color:#efd4a9; }
+        .pongal-credit span:first-child { font-family:"Noto Serif Tamil","Noto Sans Tamil",Latha,serif; font-size:clamp(12px,1.25vw,17px); }
+        .pongal-credit span:last-child { font-size:clamp(8px,.8vw,11px); letter-spacing:.28em; font-weight:500; }
+        .pongal-rule { display:flex; align-items:center; gap:8px; margin:clamp(12px,2vh,20px) 0; color:#d9ae74; }
+        .pongal-rule span { width:clamp(32px,5vw,66px); height:1px; background:linear-gradient(90deg,transparent,#c99b61); }
+        .pongal-rule span:last-child { transform:rotate(180deg); }
+        .pongal-rule i { width:6px; height:6px; border:1px solid #d6a970; transform:rotate(45deg); }
+        .pongal-title { display:flex; flex-direction:column; align-items:center; margin:0; font-weight:400; color:#ffe9bd; }
+        .pongal-title-ta { font-family:"Noto Serif Tamil","Noto Sans Tamil",Latha,serif; font-size:clamp(29px,3.7vw,64px); line-height:1.27; font-weight:700; text-shadow:0 3px 25px #2c160e9c; }
+        .pongal-title-en { font-family:Georgia,"Times New Roman",serif; font-size:clamp(14px,2vw,32px); letter-spacing:.19em; padding-left:.19em; line-height:1.5; color:#e7c795; }
+        .pongal-year { display:block; font-family:Georgia,"Times New Roman",serif; font-size:clamp(77px,12dvh,140px); line-height:.95; letter-spacing:-.055em; padding-right:.055em; font-weight:400; color:#f2d59f; text-shadow:0 4px 22px #2e190f; }
+        .pongal-cooking { display:grid; gap:5px; margin-top:clamp(14px,2.5vh,28px); }
+        .pongal-cooking span:first-child { font-family:Georgia,"Times New Roman",serif; font-size:clamp(24px,3.5dvh,42px); font-style:italic; color:#fff0d4; line-height:1.2; }
+        .pongal-cooking span:last-child { font-size:clamp(11px,1.4dvh,15px); color:#e1bd89; }
+        .pongal-counter { margin-top:clamp(13px,2.2dvh,24px); }
+        .pongal-counter-grid { display:grid; grid-template-columns:3ch auto 2ch auto 2ch; align-items:start; justify-content:center; gap:.19em; color:#ffe6b4; font-family:Georgia,"Times New Roman",serif; font-size:clamp(32px,5.15dvh,62px); font-weight:400; font-variant-numeric:tabular-nums; letter-spacing:-.045em; line-height:1.05; }
+        .pongal-counter-grid div { display:flex; flex-direction:column; gap:6px; align-items:center; }
+        .pongal-counter-grid small { font-family:Arial,sans-serif; font-size:clamp(7px,.83dvh,10px); letter-spacing:.18em; font-weight:400; color:#dbb986; line-height:1.2; }
+        .pongal-counter-grid b { font-weight:400; color:#bd905b; }
+        .pg-number { display:block; white-space:nowrap; }
+        .pongal-reveal { display:grid; gap:7px; margin-top:clamp(17px,2.8dvh,29px); color:#f4d8a8; }
+        .pongal-reveal span:first-child { font-size:clamp(12px,1.6dvh,16px); letter-spacing:.37em; padding-left:.37em; font-weight:600; }
+        .pongal-reveal span:last-child { font-size:clamp(11px,1.4dvh,14px); }
+        .pongal-dialog.is-opening .pongal-poster-art { animation:pgSharpen .95s both; }
+        .pongal-dialog.is-opening .pg-enter { animation:pgEntrance .67s cubic-bezier(.16,1,.3,1) both; }
+        .pongal-dialog.is-opening .pongal-credit { animation-delay:.3s; }
+        .pongal-dialog.is-opening .pongal-rule { animation-delay:.4s; }
+        .pongal-dialog.is-opening .pongal-title-ta { animation-delay:.52s; }
+        .pongal-dialog.is-opening .pongal-title-en { animation-delay:.66s; }
+        .pongal-dialog.is-opening .pongal-year { animation-delay:.8s; }
+        .pongal-dialog.is-opening .pongal-cooking { animation-delay:1s; }
+        .pongal-dialog.is-opening .pongal-counter { animation-delay:1.15s; }
+        .pongal-dialog.is-opening .pongal-reveal { animation-delay:1.3s; }
+        body:has(.pongal-dialog[open]) .pg-steam { animation:pgSteam 6s ease-in-out infinite; transform-box:fill-box; transform-origin:center bottom; }
+        @keyframes pgSharpen { from{filter:blur(5px);opacity:.45} to{filter:blur(0);opacity:1} }
+        @keyframes pgEntrance { from{opacity:0;transform:translateY(13px)} to{opacity:1;transform:translateY(0)} }
+        @keyframes pgSteam { 0%,100%{opacity:.45} 48%{opacity:1} }
+        @media (max-width:760px) {
+            .pongal-card-art { width:100%; opacity:.61; filter:blur(2.2px); }
+            .pongal-event-card::before { background:linear-gradient(90deg,#35231df2 0%,#35231dd4 46%,#35231d65 100%); }
+            .pongal-landscape { display:none; }
+            .pongal-portrait { display:block; }
+            .pongal-stage { min-height:max(780px,100dvh); }
+            .pongal-poster-copy { width:85%; padding-top:clamp(89px,11.5dvh,120px); padding-bottom:195px; }
+            .pongal-title-ta { font-size:clamp(29px,6.2vw,49px); }
+            .pongal-title-en { font-size:clamp(14px,3.1vw,24px); letter-spacing:.12em; padding-left:.12em; }
+            .pongal-year { font-size:clamp(85px,12dvh,125px); }
+            .pongal-close { top:max(13px,env(safe-area-inset-top)); right:max(13px,env(safe-area-inset-right)); width:40px;height:40px; }
+            .pongal-credit span:last-child { letter-spacing:.17em; }
+        }
+        @media (max-width:370px) {
+            .pongal-title-ta { font-size:26px; }
+            .pongal-poster-copy { width:91%; }
+            .pongal-credit span:last-child { font-size:7px; letter-spacing:.12em; }
+            .pongal-counter-grid { font-size:36px; }
+        }
+        @media (prefers-reduced-motion:reduce) {
+            .pongal-dialog .pg-enter,.pongal-dialog .pongal-poster-art,.pg-steam { animation:none!important; }
+            .pongal-event-card,.pongal-card-art,.pongal-arrow,.pongal-close { transition:none!important; }
+        }
+
+
+        /* PONGAL 2027 / FINAL — gold glints, opening ceremony, responsive dock & odometer. */
+        .pongal-event-card { -webkit-tap-highlight-color:transparent; }
+        .pg-card-shimmer,.pg-card-glints,.pg-card-edge {
+            position:absolute; inset:0; width:100%; height:100%; pointer-events:none; overflow:hidden;
+        }
+        .pg-card-shimmer { z-index:1; }
+        .pg-card-shimmer::after {
+            content:""; position:absolute; inset:-30% -45%;
+            background:linear-gradient(112deg,transparent 37%,rgba(253,220,153,.035) 42%,rgba(255,230,181,.18) 50%,rgba(253,220,153,.045) 55%,transparent 63%);
+            transform:translateX(-100%); animation:pgCardSweep 9s ease-in-out infinite;
+        }
+        .pg-card-glints { z-index:1; }
+        .pg-card-glints i {
+            position:absolute; left:var(--x); top:var(--y); width:var(--size); height:var(--size); border-radius:50%;
+            background:#ffe5ad; box-shadow:0 0 6px 1px #eac08380; opacity:0;
+            animation:pgCardTwinkle 7.8s ease-in-out var(--delay) infinite;
+        }
+        .pg-card-edge { z-index:3; }
+        .pg-card-edge rect { fill:none; vector-effect:non-scaling-stroke; }
+        .pg-edge-base { stroke:#e9bd74; stroke-width:1; opacity:.32; }
+        .pg-edge-travel { stroke:#f9d995; stroke-width:1.5; stroke-linecap:round; stroke-dasharray:12 88; stroke-dashoffset:0; opacity:.55; animation:pgEdgeTravel 8.5s linear infinite; }
+        .pongal-open { z-index:4; }
+        .pongal-event-card.is-revealing { box-shadow:0 0 0 1px #e6bc79,0 0 28px #d9a05a88,0 22px 55px #43271d33; }
+        .pongal-event-card.is-revealing .pg-edge-base { opacity:1; stroke-width:2; }
+        .pongal-event-card.is-revealing .pongal-card-art { filter:blur(.4px); opacity:1; }
+        .pongal-event-card.is-revealing .pg-card-shimmer::after { animation:pgCardFlash .85s ease-out both; }
+        @keyframes pgCardSweep { 0%,18%{transform:translateX(-100%)} 46%,100%{transform:translateX(100%)} }
+        @keyframes pgCardTwinkle { 0%,18%,47%,100%{opacity:0;transform:scale(.45)} 28%{opacity:.75;transform:scale(1)} 36%{opacity:.16;transform:scale(.7)} }
+        @keyframes pgEdgeTravel { to{stroke-dashoffset:-100} }
+        @keyframes pgCardFlash { from{transform:translateX(-55%);opacity:1} to{transform:translateX(60%);opacity:.4} }
+
+        /* The poster is intentionally laid out in normal flow. The pot sits in
+           its own bottom-docked area instead of being distorted by the canvas. */
+        .pongal-dialog { width:100%; height:100%; height:100dvh; }
+        .pongal-dialog[open]::backdrop { animation:pgBackdrop .8s ease-out both; }
+        .pongal-scroll { overflow-x:hidden; scrollbar-width:thin; scrollbar-color:#b98b56 #39231c; }
+        .pongal-stage {
+            min-height:max(650px,100vh); min-height:max(650px,100dvh);
+            display:flex; flex-direction:column; align-items:center; justify-content:flex-start;
+            padding:0 0 max(24px,7dvh,env(safe-area-inset-bottom));
+        }
+        .pongal-poster-copy {
+            flex:0 0 auto; width:min(80%,940px);
+            padding:clamp(66px,9.5dvh,110px) 0 0;
+            line-height:1.4;
+        }
+        .pongal-title-ta { font-size:clamp(29px,min(3.7vw,6.7dvh),64px); }
+        .pongal-title-en { font-size:clamp(14px,min(2vw,3.6dvh),32px); }
+        .pongal-year { font-size:clamp(72px,11.3dvh,140px); }
+        .pongal-rule { margin:clamp(8px,1.65dvh,18px) 0; }
+        .pongal-cooking { margin-top:clamp(12px,2.2dvh,24px); gap:3px; }
+        .pongal-counter { margin-top:clamp(11px,1.9dvh,22px); }
+        .pongal-reveal { margin-top:clamp(15px,2.1dvh,24px); gap:5px; }
+        .pongal-ground {
+            flex:1 0 auto; width:100%;
+            display:flex; align-items:flex-end; justify-content:center;
+            padding-top:12px; min-height:clamp(116px,18dvh,185px);
+            pointer-events:none;
+        }
+        .pg-ground-pot { width:auto; height:clamp(122px,20dvh,215px); max-width:55%; overflow:visible; }
+        .pg-pot-steam { opacity:.7; animation:pgSteamBreath 5.8s ease-in-out infinite; transform-origin:0 -150px; }
+        @keyframes pgSteamBreath { 0%,100%{opacity:.38;transform:translateY(3px)} 50%{opacity:.92;transform:translateY(-5px)} }
+        .pongal-close {
+            position:absolute; z-index:9;
+            top:max(18px,env(safe-area-inset-top)); right:max(18px,env(safe-area-inset-right));
+        }
+        .pg-poster-trace { position:absolute; z-index:0; inset:0; width:100%; height:100%; pointer-events:none; }
+        .pg-poster-trace rect { fill:none; stroke:#f6d596; stroke-width:1.2; vector-effect:non-scaling-stroke; stroke-dasharray:100; stroke-dashoffset:100; opacity:0; }
+        .pg-poster-wash { position:absolute; inset:0; z-index:0; pointer-events:none; opacity:0; background:radial-gradient(ellipse at 50% 45%,#f5d29e33,transparent 65%); }
+        .pongal-dialog.is-opening .pg-poster-wash { animation:pgPosterWash 1.65s .15s ease-out both; }
+        .pongal-dialog.is-opening .pg-poster-trace rect { animation:pgTrace 1.5s .45s ease-in-out both; }
+        .pongal-dialog.is-opening .pongal-poster-art { animation:pgSharpen 1.02s both; }
+        .pongal-dialog.is-opening .pongal-credit { animation-delay:.69s; }
+        .pongal-dialog.is-opening .pongal-rule { animation-delay:.78s; }
+        .pongal-dialog.is-opening .pongal-title-ta { animation-delay:.95s; }
+        .pongal-dialog.is-opening .pongal-title-en { animation-delay:1.12s; }
+        .pongal-dialog.is-opening .pongal-year { animation:pgYearEntrance .82s 1.27s cubic-bezier(.16,1,.3,1) both; }
+        .pongal-dialog.is-opening .pongal-cooking { animation-delay:1.60s; }
+        .pongal-dialog.is-opening .pongal-counter { animation-delay:1.84s; }
+        .pongal-dialog.is-opening .pongal-reveal { animation-delay:2.12s; }
+        .pongal-dialog.is-opening .pongal-ground { animation:pgEntrance .95s .80s cubic-bezier(.16,1,.3,1) both; }
+        @keyframes pgBackdrop { from{background:rgba(27,16,12,0)} to{background:rgba(27,16,12,.82)} }
+        @keyframes pgPosterWash { 0%{opacity:0} 25%{opacity:.75} 100%{opacity:0} }
+        @keyframes pgTrace { 0%{stroke-dashoffset:100;opacity:0} 14%{opacity:.85} 72%{stroke-dashoffset:0;opacity:.7} 100%{stroke-dashoffset:0;opacity:0} }
+        @keyframes pgYearEntrance { from{opacity:0;transform:translateY(8px) scale(.94);filter:blur(2px)} to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)} }
+
+        /* Mechanical numerical display. Each roller has a permanent digit well.
+           The colon and unit labels never animate or change position. */
+        .pongal-counter-grid {
+            --pg-wheel-width:.61em; --pg-wheel-height:1.12em;
+            grid-template-columns:calc(3 * var(--pg-wheel-width)) auto calc(2 * var(--pg-wheel-width)) auto calc(2 * var(--pg-wheel-width));
+            gap:.15em; align-items:start; line-height:1.12;
+            font-size:clamp(29px,min(5.4dvh,8vw),64px);
+            letter-spacing:0;
+        }
+        .pongal-counter-grid > div { display:flex; flex-direction:column; gap:5px; align-items:center; min-width:0; }
+        .pongal-counter-grid b { line-height:var(--pg-wheel-height); align-self:start; }
+        .pongal-counter-grid small { white-space:nowrap; }
+        .pg-number { display:flex; justify-content:flex-end; height:var(--pg-wheel-height); }
+        .pg-wheel {
+            flex:0 0 var(--pg-wheel-width); width:var(--pg-wheel-width); height:var(--pg-wheel-height);
+            position:relative; overflow:hidden; display:block;
+            -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 12%,#000 88%,transparent 100%);
+            mask-image:linear-gradient(to bottom,transparent 0%,#000 12%,#000 88%,transparent 100%);
+        }
+        .pg-reel { display:block; width:100%; transform:translateY(0); }
+        .pg-digit {
+            display:block; flex:none; height:var(--pg-wheel-height); line-height:var(--pg-wheel-height);
+            width:100%; text-align:center; font-variant-numeric:tabular-nums; white-space:pre;
+        }
+        @media (max-width:760px) {
+            .pongal-stage { min-height:max(640px,100vh); min-height:max(640px,100dvh); padding-bottom:max(20px,6dvh,env(safe-area-inset-bottom)); }
+            .pongal-poster-copy { width:87%; padding-top:clamp(75px,10.3dvh,108px); padding-bottom:0; }
+            .pongal-title-ta { font-size:clamp(27px,6.2vw,49px); line-height:1.28; }
+            .pongal-title-en { font-size:clamp(13px,3.1vw,24px); line-height:1.45; }
+            .pongal-year { font-size:clamp(71px,11.6dvh,124px); }
+            .pongal-counter-grid { font-size:clamp(29px,min(9vw,5.5dvh),48px); gap:.13em; }
+            .pongal-ground { padding-top:10px; min-height:clamp(112px,17dvh,170px); }
+            .pg-ground-pot { height:clamp(120px,19dvh,180px); }
+            .pongal-close { width:44px; height:44px; top:max(13px,env(safe-area-inset-top)); right:max(13px,env(safe-area-inset-right)); }
+        }
+        @media (max-width:370px) {
+            .pongal-poster-copy { width:91%; }
+            .pongal-title-ta { font-size:clamp(24px,7vw,28px); }
+            .pongal-counter-grid { font-size:clamp(28px,9vw,34px); }
+            .pongal-credit span:last-child { font-size:8px; letter-spacing:.1em; }
+        }
+        @media (orientation:portrait) and (min-width:761px) and (max-aspect-ratio:4/5) {
+            .pongal-landscape { display:none; }
+            .pongal-portrait { display:block; }
+            .pongal-poster-copy { width:86%; padding-top:clamp(90px,10dvh,120px); }
+            .pongal-title-ta { font-size:clamp(36px,5.6vw,64px); }
+            .pongal-title-en { font-size:clamp(21px,2.8vw,30px); }
+            .pongal-counter-grid { font-size:clamp(42px,5.2dvh,64px); }
+            .pongal-stage { padding-bottom:max(26px,6dvh,env(safe-area-inset-bottom)); }
+        }
+        @media (min-width:761px) and (max-height:800px) and (orientation:landscape) {
+            .pongal-poster-copy { padding-top:clamp(58px,8.6dvh,72px); }
+            .pongal-stage { padding-bottom:max(23px,5.8dvh,env(safe-area-inset-bottom)); }
+            .pg-ground-pot { height:clamp(116px,18dvh,144px); }
+            .pongal-title-ta { font-size:clamp(28px,min(3.7vw,6.2dvh),52px); }
+        }
+        @media (max-height:710px) and (orientation:portrait) {
+            .pongal-poster-copy { padding-top:65px; }
+            .pongal-year { font-size:clamp(64px,11dvh,86px); }
+            .pongal-ground { min-height:105px; }
+            .pg-ground-pot { height:116px; }
+        }
+        @media (max-height:550px) and (orientation:landscape) {
+            .pongal-stage { min-height:640px; }
+            .pongal-poster-copy { padding-top:64px; }
+            .pongal-ground { min-height:112px; }
+            .pg-ground-pot { height:122px; }
+            .pongal-landscape { display:block; }
+            .pongal-portrait { display:none; }
+        }
+        @media (prefers-reduced-motion:reduce) {
+            .pg-card-shimmer::after,.pg-card-glints i,.pg-edge-travel,.pg-pot-steam,
+            .pongal-dialog[open]::backdrop,.pongal-dialog.is-opening .pg-poster-wash,
+            .pongal-dialog.is-opening .pg-poster-trace rect,.pongal-dialog.is-opening .pongal-year,
+            .pongal-dialog.is-opening .pongal-ground { animation:none!important; }
+            .pg-card-glints i { opacity:.20; }
+        }
+
+    </style>
 
 </head>
 
@@ -2089,14 +2690,286 @@
 
     <!-- =========================================================
          TAMIL LETTER RAIN
-    ========================================================= -->
+    ========================================================== -->
 
     <div id="tamilRain"></div>
+
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="pongal-definitions" style="position:absolute;pointer-events:none;overflow:hidden">
+<defs>
+  <linearGradient id="pg-gold" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f4d99b"/><stop offset=".46" stop-color="#c99752"/><stop offset="1" stop-color="#8d5636"/></linearGradient>
+  <linearGradient id="pg-clay" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a95d37"/><stop offset=".45" stop-color="#713823"/><stop offset="1" stop-color="#3e211a"/></linearGradient>
+  <radialGradient id="pg-halo"><stop stop-color="#dc9c48" stop-opacity=".14"/><stop offset="1" stop-color="#a4612d" stop-opacity="0"/></radialGradient>
+  <pattern id="pg-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(36)"><path d="M0 0v6" stroke="#e9bf7d" stroke-opacity=".15" stroke-width="1"/></pattern>
+  <g id="pg-leaf"><path d="M0 0C-9 15-12 38 0 57C12 38 9 15 0 0Z" fill="#825336" stroke="url(#pg-gold)" stroke-width="1.2"/><path d="M0 3V53M0 17L-6 25M0 25L6 33M0 35L-4 41" fill="none" stroke="#d0a26b" stroke-width=".75"/></g>
+  <g id="pg-cane">
+    <path d="M20 0C7 145-4 308-2 489S8 669 12 760L26 760C18 624 11 551 12 489S23 145 35 0Z" fill="#503328" stroke="url(#pg-gold)" stroke-width="1.7"/>
+    <path d="M27 7Q8 350 18 746" fill="none" stroke="#d6a763" stroke-opacity=".6" stroke-width="1"/>
+
+<path d="M17.4 30q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M13.7 73q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M10.3 116q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M7.2 159q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M4.5 202q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M2.3 245q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M0.7 288q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M-0.2 331q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M-0.5 374q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M-0.1 417q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M1.0 460q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M2.8 503q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M5.1 546q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M8.0 589q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M11.4 632q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M15.1 675q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+<path d="M19.0 718q7 5 16 0m-16 4q7 5 16 0" fill="none" stroke="#d1a068" stroke-opacity=".82" stroke-width="1.5"/>
+
+    <g fill="#61462c" stroke="url(#pg-gold)" stroke-width="1.35" stroke-linejoin="round">
+      <path d="M27 35C-18-13-66-44-136-51C-57-18-28 30 27 35Z"/>
+      <path d="M29 62C77 9 132-8 220 2C136 17 85 55 29 62Z"/>
+      <path d="M24 103C-50 39-104 32-183 52C-95 60-55 111 24 103Z"/>
+      <path d="M20 129C83 78 150 82 218 109C134 103 82 145 20 129Z"/>
+      <path d="M16 178C-56 119-127 132-176 162C-95 142-61 187 16 178Z"/>
+      <path d="M12 216C66 164 123 164 186 183C121 187 74 230 12 216Z"/>
+      <path d="M8 256C-41 211-92 212-134 244C-67 224-45 271 8 256Z"/>
+    </g>
+    <g fill="none" stroke="#d1a36b" stroke-width=".8" opacity=".8">
+      <path d="M27 35Q-44-34-136-51M29 62Q113 1 220 2M24 103Q-83 39-183 52M20 129Q127 82 218 109M16 178Q-77 122-176 162M12 216Q103 163 186 183M8 256Q-64 216-134 244"/>
+    </g>
+  </g>
+  <g id="pg-rosette" stroke="url(#pg-gold)" fill="none" stroke-width="1.1">
+    <circle r="6"/><circle r="14"/><circle r="22"/>
+
+<path d="M0-14Q-9-25 0-34Q9-25 0-14Z" transform="rotate(0)"/>
+<path d="M0-14Q-9-25 0-34Q9-25 0-14Z" transform="rotate(30)"/>
+<path d="M0-14Q-9-25 0-34Q9-25 0-14Z" transform="rotate(60)"/>
+<path d="M0-14Q-9-25 0-34Q9-25 0-14Z" transform="rotate(90)"/>
+<path d="M0-14Q-9-25 0-34Q9-25 0-14Z" transform="rotate(120)"/>
+<path d="M0-14Q-9-25 0-34Q9-25 0-14Z" transform="rotate(150)"/>
+<path d="M0-14Q-9-25 0-34Q9-25 0-14Z" transform="rotate(180)"/>
+<path d="M0-14Q-9-25 0-34Q9-25 0-14Z" transform="rotate(210)"/>
+<path d="M0-14Q-9-25 0-34Q9-25 0-14Z" transform="rotate(240)"/>
+<path d="M0-14Q-9-25 0-34Q9-25 0-14Z" transform="rotate(270)"/>
+<path d="M0-14Q-9-25 0-34Q9-25 0-14Z" transform="rotate(300)"/>
+<path d="M0-14Q-9-25 0-34Q9-25 0-14Z" transform="rotate(330)"/>
+<circle r="36" stroke-dasharray="1 4"/></g>
+  <g id="pg-kolam" fill="none" stroke="#e1b97d" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(0)"><path d="M0-12C-28-42-38-76-18-94C-4-108 16-93 15-77C14-60-9-49-24-60C-44-77-28-119 0-140C28-119 44-77 24-60C9-49-14-60-15-77C-16-93 4-108 18-94C38-76 28-42 0-12Z"/><circle cx="0" cy="-119" r="2.5" fill="#e1b97d" stroke="none"/><path d="M-8-147L0-155 8-147 0-139Z"/></g>
+<g transform="rotate(45)"><path d="M0-12C-28-42-38-76-18-94C-4-108 16-93 15-77C14-60-9-49-24-60C-44-77-28-119 0-140C28-119 44-77 24-60C9-49-14-60-15-77C-16-93 4-108 18-94C38-76 28-42 0-12Z"/><circle cx="0" cy="-119" r="2.5" fill="#e1b97d" stroke="none"/><path d="M-8-147L0-155 8-147 0-139Z"/></g>
+<g transform="rotate(90)"><path d="M0-12C-28-42-38-76-18-94C-4-108 16-93 15-77C14-60-9-49-24-60C-44-77-28-119 0-140C28-119 44-77 24-60C9-49-14-60-15-77C-16-93 4-108 18-94C38-76 28-42 0-12Z"/><circle cx="0" cy="-119" r="2.5" fill="#e1b97d" stroke="none"/><path d="M-8-147L0-155 8-147 0-139Z"/></g>
+<g transform="rotate(135)"><path d="M0-12C-28-42-38-76-18-94C-4-108 16-93 15-77C14-60-9-49-24-60C-44-77-28-119 0-140C28-119 44-77 24-60C9-49-14-60-15-77C-16-93 4-108 18-94C38-76 28-42 0-12Z"/><circle cx="0" cy="-119" r="2.5" fill="#e1b97d" stroke="none"/><path d="M-8-147L0-155 8-147 0-139Z"/></g>
+<g transform="rotate(180)"><path d="M0-12C-28-42-38-76-18-94C-4-108 16-93 15-77C14-60-9-49-24-60C-44-77-28-119 0-140C28-119 44-77 24-60C9-49-14-60-15-77C-16-93 4-108 18-94C38-76 28-42 0-12Z"/><circle cx="0" cy="-119" r="2.5" fill="#e1b97d" stroke="none"/><path d="M-8-147L0-155 8-147 0-139Z"/></g>
+<g transform="rotate(225)"><path d="M0-12C-28-42-38-76-18-94C-4-108 16-93 15-77C14-60-9-49-24-60C-44-77-28-119 0-140C28-119 44-77 24-60C9-49-14-60-15-77C-16-93 4-108 18-94C38-76 28-42 0-12Z"/><circle cx="0" cy="-119" r="2.5" fill="#e1b97d" stroke="none"/><path d="M-8-147L0-155 8-147 0-139Z"/></g>
+<g transform="rotate(270)"><path d="M0-12C-28-42-38-76-18-94C-4-108 16-93 15-77C14-60-9-49-24-60C-44-77-28-119 0-140C28-119 44-77 24-60C9-49-14-60-15-77C-16-93 4-108 18-94C38-76 28-42 0-12Z"/><circle cx="0" cy="-119" r="2.5" fill="#e1b97d" stroke="none"/><path d="M-8-147L0-155 8-147 0-139Z"/></g>
+<g transform="rotate(315)"><path d="M0-12C-28-42-38-76-18-94C-4-108 16-93 15-77C14-60-9-49-24-60C-44-77-28-119 0-140C28-119 44-77 24-60C9-49-14-60-15-77C-16-93 4-108 18-94C38-76 28-42 0-12Z"/><circle cx="0" cy="-119" r="2.5" fill="#e1b97d" stroke="none"/><path d="M-8-147L0-155 8-147 0-139Z"/></g>
+<circle r="9"/><circle r="4" fill="#e1b97d"/></g>
+ <g id="pg-pot">
+   <!-- Brass-edged terracotta vessel, ornamental bands and rice overflow. -->
+   <ellipse cy="138" rx="137" ry="15" fill="#140d0b" opacity=".65"/>
+   <path d="M-75-94C-72-72-114-49-125-6C-145 70-90 131 0 132C90 131 145 70 125-6C114-49 72-72 75-94Z" fill="url(#pg-clay)" stroke="url(#pg-gold)" stroke-width="2.2"/>
+   <path d="M-75-94C-72-72-114-49-125-6C-145 70-90 131 0 132C90 131 145 70 125-6C114-49 72-72 75-94Z" fill="url(#pg-hatch)"/>
+   <path d="M-119-24Q0 3 119-24M-129 5Q0 34 129 5M-124 45Q0 73 124 45M-109 77Q0 100 109 77M-80 112Q0 125 80 112" fill="none" stroke="url(#pg-gold)" stroke-width="2"/>
+   <path d="M-125-16Q0 11 125-16M-127 13Q0 42 127 13M-120 52Q0 81 120 52M-104 84Q0 108 104 84" fill="none" stroke="#e4b774" stroke-opacity=".55" stroke-width=".8"/>
+   <path d="M-76-92L-83-109Q-85-116-72-119Q0-131 72-119Q85-116 83-109L76-92Q0-79-76-92Z" fill="#b37b45" stroke="#f0d099" stroke-width="1.8"/>
+   <ellipse cy="-117" rx="80" ry="15" fill="#38271c" stroke="#d9b275" stroke-width="1.5"/>
+   <path d="M-77-117C-72-130-55-134-47-129C-42-144-26-150-15-140C1-155 18-146 22-139C34-150 52-142 57-132C75-136 82-125 78-117C64-108 62-91 52-89C42-88 43-113 26-112C9-110 15-99 4-98C-9-97-14-113-30-113C-42-114-49-96-59-101C-64-106-64-114-77-117Z" fill="#f2e0b3" stroke="#d1a56c" stroke-width="1.5"/>
+
+<g transform="translate(-104 27.0)" stroke="#e6be81" fill="none" stroke-width="1"><path d="M0-10Q-8-3 0 5Q8-3 0-10ZM0 5V12M-6 8Q0 0 6 8"/><circle cy="-14" r="1.3" fill="#e6be81"/></g>
+<g transform="translate(-78 30.9)" stroke="#e6be81" fill="none" stroke-width="1"><path d="M0-10Q-8-3 0 5Q8-3 0-10ZM0 5V12M-6 8Q0 0 6 8"/><circle cy="-14" r="1.3" fill="#e6be81"/></g>
+<g transform="translate(-52 33.7)" stroke="#e6be81" fill="none" stroke-width="1"><path d="M0-10Q-8-3 0 5Q8-3 0-10ZM0 5V12M-6 8Q0 0 6 8"/><circle cy="-14" r="1.3" fill="#e6be81"/></g>
+<g transform="translate(-26 35.4)" stroke="#e6be81" fill="none" stroke-width="1"><path d="M0-10Q-8-3 0 5Q8-3 0-10ZM0 5V12M-6 8Q0 0 6 8"/><circle cy="-14" r="1.3" fill="#e6be81"/></g>
+<g transform="translate(0 36.0)" stroke="#e6be81" fill="none" stroke-width="1"><path d="M0-10Q-8-3 0 5Q8-3 0-10ZM0 5V12M-6 8Q0 0 6 8"/><circle cy="-14" r="1.3" fill="#e6be81"/></g>
+<g transform="translate(26 35.4)" stroke="#e6be81" fill="none" stroke-width="1"><path d="M0-10Q-8-3 0 5Q8-3 0-10ZM0 5V12M-6 8Q0 0 6 8"/><circle cy="-14" r="1.3" fill="#e6be81"/></g>
+<g transform="translate(52 33.7)" stroke="#e6be81" fill="none" stroke-width="1"><path d="M0-10Q-8-3 0 5Q8-3 0-10ZM0 5V12M-6 8Q0 0 6 8"/><circle cy="-14" r="1.3" fill="#e6be81"/></g>
+<g transform="translate(78 30.9)" stroke="#e6be81" fill="none" stroke-width="1"><path d="M0-10Q-8-3 0 5Q8-3 0-10ZM0 5V12M-6 8Q0 0 6 8"/><circle cy="-14" r="1.3" fill="#e6be81"/></g>
+<g transform="translate(104 27.0)" stroke="#e6be81" fill="none" stroke-width="1"><path d="M0-10Q-8-3 0 5Q8-3 0-10ZM0 5V12M-6 8Q0 0 6 8"/><circle cy="-14" r="1.3" fill="#e6be81"/></g>
+
+   <path d="M-53 91Q-80 85-94 66M-76 113Q-98 95-111 74" fill="none" stroke="#f1c38a" stroke-opacity=".35" stroke-width="2"/>
+ </g>
+ <g id="pg-steam" fill="none" stroke="#f4d9ac" stroke-width="2" stroke-linecap="round">
+    <path d="M-37 0C-65-29-10-43-34-78S-30-122-22-143" opacity=".6"/>
+    <path d="M0 0C-25-31 32-46 4-82S15-130 8-154" opacity=".75"/>
+    <path d="M42 0C18-24 72-52 44-83S47-116 55-132" opacity=".48"/>
+ </g>
+ <g id="pg-landscape-frame">
+   <ellipse cx="720" cy="360" rx="540" ry="375" fill="url(#pg-halo)"/>
+   <g stroke="#bd8a55" fill="none" opacity=".55">
+     <rect x="22" y="22" width="1396" height="856" rx="3" stroke-width="1"/>
+     <rect x="31" y="31" width="1378" height="838" rx="1" stroke-width=".6"/>
+     <path d="M40 150V40H150 M1290 40H1400V150 M40 750V860H150 M1290 860H1400V750" stroke-width="2"/>
+   </g>
+   <g transform="translate(720 310)" opacity=".36" fill="none" stroke="url(#pg-gold)">
+     <circle r="242" stroke-width=".65"/><circle r="250" stroke-width="1"/><circle r="258" stroke-dasharray="1 5" stroke-width="2"/>
+
+<path d="M0 -264V-276" transform="rotate(0)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(5)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(10)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(15)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(20)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(25)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(30)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(35)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(40)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(45)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(50)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(55)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(60)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(65)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(70)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(75)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(80)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(85)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(90)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(95)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(100)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(105)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(110)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(115)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(120)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(125)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(130)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(135)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(140)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(145)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(150)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(155)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(160)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(165)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(170)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(175)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(180)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(185)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(190)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(195)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(200)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(205)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(210)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(215)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(220)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(225)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(230)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(235)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(240)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(245)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(250)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(255)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(260)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(265)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(270)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(275)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(280)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(285)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(290)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(295)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(300)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(305)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(310)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(315)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(320)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(325)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(330)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(335)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(340)" stroke-width=".8"/>
+<path d="M0 -264V-276" transform="rotate(345)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(350)" stroke-width=".8"/>
+<path d="M0 -264V-270" transform="rotate(355)" stroke-width=".8"/>
+</g>
+   <g stroke="url(#pg-gold)" fill="none" opacity=".73">
+    <path d="M42 41Q211 125 384 41Q552 125 720 41Q888 125 1056 41Q1229 125 1398 41" stroke-width="2"/>
+    <path d="M42 45Q211 130 384 45Q552 130 720 45Q888 130 1056 45Q1229 130 1398 45" stroke-width=".65"/>
+   </g>
+
+<use href="#pg-leaf" transform="translate(76.2 56.1) rotate(-12.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(110.4 67.9) rotate(-9.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(144.6 76.3) rotate(-6.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(178.8 81.3) rotate(-3.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(213.0 83.0) rotate(0.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(247.2 81.3) rotate(3.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(281.4 76.3) rotate(6.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(315.6 67.9) rotate(9.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(349.8 56.1) rotate(12.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(417.6 56.1) rotate(-12.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(451.2 67.9) rotate(-9.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(484.8 76.3) rotate(-6.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(518.4 81.3) rotate(-3.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(552.0 83.0) rotate(0.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(585.6 81.3) rotate(3.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(619.2 76.3) rotate(6.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(652.8 67.9) rotate(9.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(686.4 56.1) rotate(12.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(753.6 56.1) rotate(-12.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(787.2 67.9) rotate(-9.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(820.8 76.3) rotate(-6.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(854.4 81.3) rotate(-3.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(888.0 83.0) rotate(0.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(921.6 81.3) rotate(3.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(955.2 76.3) rotate(6.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(988.8 67.9) rotate(9.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(1022.4 56.1) rotate(12.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(1090.2 56.1) rotate(-12.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(1124.4 67.9) rotate(-9.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(1158.6 76.3) rotate(-6.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(1192.8 81.3) rotate(-3.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(1227.0 83.0) rotate(0.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(1261.2 81.3) rotate(3.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(1295.4 76.3) rotate(6.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(1329.6 67.9) rotate(9.0) scale(.72)"/>
+<use href="#pg-leaf" transform="translate(1363.8 56.1) rotate(12.0) scale(.72)"/>
+<use href="#pg-rosette" transform="translate(42 43) scale(.46)"/>
+<use href="#pg-rosette" transform="translate(384 43) scale(.46)"/>
+<use href="#pg-rosette" transform="translate(720 43) scale(.46)"/>
+<use href="#pg-rosette" transform="translate(1056 43) scale(.46)"/>
+<use href="#pg-rosette" transform="translate(1398 43) scale(.46)"/>
+
+   <g opacity=".92">
+     <g transform="translate(154 118) rotate(-9)"><use href="#pg-cane" transform="translate(-21 21) rotate(-7) scale(.83)"/><use href="#pg-cane"/></g>
+     <g transform="translate(1286 118) scale(-1 1) rotate(-9)"><use href="#pg-cane" transform="translate(-21 21) rotate(-7) scale(.83)"/><use href="#pg-cane"/></g>
+   </g>
+   <g opacity=".57"><use href="#pg-kolam" transform="translate(720 821) scale(2.55 .42)"/><use href="#pg-kolam" transform="translate(322 830) scale(.79 .22)"/><use href="#pg-kolam" transform="translate(1118 830) scale(.79 .22)"/></g>
+   <g opacity=".8">
+      <use href="#pg-rosette" transform="translate(58 840) scale(.51)"/>
+      <use href="#pg-rosette" transform="translate(1382 840) scale(.51)"/>
+   </g>
+ </g>
+ <g id="pg-scene">
+   <use href="#pg-landscape-frame"/>
+   <g transform="translate(720 772) scale(.60)">
+       <use href="#pg-steam" transform="translate(0 -145)"/>
+       <use href="#pg-pot"/>
+   </g>
+ </g>
+ <!-- A compact composition for portrait screens reuses identical motifs. -->
+ <g id="pg-portrait-frame">
+   <ellipse cx="300" cy="335" rx="288" ry="340" fill="url(#pg-halo)"/>
+   <rect x="15" y="15" width="570" height="870" fill="none" stroke="#c69762" stroke-opacity=".56"/>
+   <rect x="22" y="22" width="556" height="856" fill="none" stroke="#c69762" stroke-opacity=".33"/>
+   <path d="M25 27Q162 94 300 27Q438 94 575 27" fill="none" stroke="#c69762" stroke-width="1.5"/>
+
+<use href="#pg-leaf" transform="translate(55.6 40.2) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(86.1 50.2) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(116.7 56.8) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(147.2 60.1) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(177.8 60.1) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(208.3 56.8) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(238.9 50.2) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(269.4 40.2) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(330.6 40.2) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(361.1 50.2) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(391.7 56.8) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(422.2 60.1) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(452.8 60.1) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(483.3 56.8) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(513.9 50.2) scale(.61)"/>
+<use href="#pg-leaf" transform="translate(544.4 40.2) scale(.61)"/>
+<g opacity=".32"><circle cx="300" cy="306" r="216" fill="none" stroke="url(#pg-gold)"/><circle cx="300" cy="306" r="226" fill="none" stroke="url(#pg-gold)" stroke-dasharray="1 5" stroke-width="2"/></g>
+   <g opacity=".76"><use href="#pg-cane" transform="translate(28 164) rotate(-3) scale(.65 .86)"/><use href="#pg-cane" transform="translate(572 164) scale(-1 1) rotate(-3) scale(.65 .86)"/></g>
+   <use href="#pg-kolam" transform="translate(300 839) scale(1.55 .32)" opacity=".65"/>
+ </g>
+</defs></svg>
 
 
     <!-- =========================================================
          NAVIGATION
-    ========================================================= -->
+    ========================================================== -->
 
     <nav>
 
@@ -2243,7 +3116,7 @@
 
     <!-- =========================================================
          MAIN
-    ========================================================= -->
+    ========================================================== -->
 
     <main>
 
@@ -2299,21 +3172,149 @@
 
 
         <!-- =====================================================
-             ACTIVE EVENTS
+             CURRENT EVENTS / NO EVENTS
         ====================================================== -->
 
-        <section class="active-events"><div class="events-inner">
-<div class="section-label"><span class="active-status" aria-hidden="true"></span><span class="" data-en="Active Events" data-ta="நடைபெறும் நிகழ்வுகள்">நடைபெறும் நிகழ்வுகள்</span></div><h2 class="events-heading" data-en="Celebrating Mahakavi Bharathiyar." data-ta="மகாகவியைப் போற்றுவோம்.">மகாகவியைப் போற்றுவோம்.</h2><p class="events-description" data-en="Two online competitions celebrating the birth anniversary of Mahakavi Subramania Bharathiyar." data-ta="மகாகவி சுப்பிரமணிய பாரதியாரின் பிறந்தநாளை முன்னிட்டு இரண்டு இணையவழிப் போட்டிகள்.">மகாகவி சுப்பிரமணிய பாரதியாரின் பிறந்தநாளை முன்னிட்டு இரண்டு இணையவழிப் போட்டிகள்.</p><div class="active-events-grid"><article class="poster-event"><div class="poster-card"><div class="poster-card-inner">
-<button type="button" class="poster-face poster-front" aria-label="Online Poetry Competition" aria-expanded="false" aria-controls="competition-1">
-<span class="poster-fallback">இணையவழிக் கவிதைப் போட்டி</span>
-<img src="images/poetry-contest-poster.jpeg" alt="Online Poetry Competition" loading="lazy" onerror="this.hidden=true;this.style.display='none'">
-</button><div class="poster-face poster-back" id="competition-1" inert aria-hidden="true"><div class="poster-back-content"><span class="competition-label" data-en="ONLINE COMPETITION" data-ta="இணையவழிப் போட்டி">இணையவழிப் போட்டி</span><h3 class="competition-title" data-en="Online Poetry Competition" data-ta="இணையவழிக் கவிதைப் போட்டி">இணையவழிக் கவிதைப் போட்டி</h3><p class="competition-description" data-en="Celebrate Bharathiyar through your poetry." data-ta="பாரதியாரைக் கவிதையின் வழியே போற்றுவோம்.">பாரதியாரைக் கவிதையின் வழியே போற்றுவோம்.</p><div class="competition-prizes"><div><span class="" data-en="First prize" data-ta="முதல் பரிசு">முதல் பரிசு</span><strong class="prize-amount">₹500</strong></div><div><span class="" data-en="Second prize" data-ta="இரண்டாம் பரிசு">இரண்டாம் பரிசு</span><strong class="prize-amount">₹300</strong></div></div><div class="competition-dates"><p class="" data-en="Submissions: 2–7 Dec 2026" data-ta="படைப்புகள் சமர்ப்பிக்க: 2–7 டிசம்பர் 2026">படைப்புகள் சமர்ப்பிக்க: 2–7 டிசம்பர் 2026</p><p class="" data-en="Registration deadline: 8 Dec 2026" data-ta="பதிவு செய்ய இறுதி நாள்: 8 டிசம்பர் 2026">பதிவு செய்ய இறுதி நாள்: 8 டிசம்பர் 2026</p></div><a class="competition-register" href="https://forms.gle/957hH7PvniMeFc319" target="_blank" rel="noopener noreferrer" data-en="Register now" data-ta="பதிவு செய்யுங்கள்">பதிவு செய்யுங்கள்</a><p class="registration-note" data-en="Full rules in the registration form." data-ta="முழு விதிமுறைகள் பதிவுப் படிவத்தில் உள்ளன.">முழு விதிமுறைகள் பதிவுப் படிவத்தில் உள்ளன.</p><button type="button" class="poster-back-button" data-en="← Go back" data-ta="← திரும்புக">← திரும்புக</button></div></div></div></div><p class="poster-hint" data-en="Tap the poster for details &amp; registration" data-ta="விவரங்கள் மற்றும் பதிவுக்கு சுவரொட்டியைத் தொடவும்">விவரங்கள் மற்றும் பதிவுக்கு சுவரொட்டியைத் தொடவும்</p></article><article class="poster-event"><div class="poster-card"><div class="poster-card-inner">
-<button type="button" class="poster-face poster-front" aria-label="Online Poster Design Competition" aria-expanded="false" aria-controls="competition-2">
-<span class="poster-fallback">மகாகவி – இணையவழி சுவரொட்டி வடிவமைப்புப் போட்டி</span>
-<img src="images/poster-design-contest.jpeg" alt="Online Poster Design Competition" loading="lazy" onerror="this.hidden=true;this.style.display='none'">
-</button><div class="poster-face poster-back" id="competition-2" inert aria-hidden="true"><div class="poster-back-content"><span class="competition-label" data-en="ONLINE COMPETITION" data-ta="இணையவழிப் போட்டி">இணையவழிப் போட்டி</span><h3 class="competition-title" data-en="Online Poster Design Competition" data-ta="இணையவழி சுவரொட்டி வடிவமைப்புப் போட்டி">இணையவழி சுவரொட்டி வடிவமைப்புப் போட்டி</h3><p class="competition-description" data-en="Create an original poster celebrating Bharathiyar." data-ta="பாரதியாரைப் போற்றும் தனித்துவமான சுவரொட்டியை வடிவமைக்கவும்.">பாரதியாரைப் போற்றும் தனித்துவமான சுவரொட்டியை வடிவமைக்கவும்.</p><div class="competition-prizes"><div><span class="" data-en="First prize" data-ta="முதல் பரிசு">முதல் பரிசு</span><strong class="prize-amount">₹500</strong></div><div><span class="" data-en="Second prize" data-ta="இரண்டாம் பரிசு">இரண்டாம் பரிசு</span><strong class="prize-amount">₹300</strong></div></div><div class="competition-dates"><p class="" data-en="Submissions: 2–7 Dec 2026" data-ta="படைப்புகள் சமர்ப்பிக்க: 2–7 டிசம்பர் 2026">படைப்புகள் சமர்ப்பிக்க: 2–7 டிசம்பர் 2026</p><p class="" data-en="Registration deadline: 8 Dec 2026" data-ta="பதிவு செய்ய இறுதி நாள்: 8 டிசம்பர் 2026">பதிவு செய்ய இறுதி நாள்: 8 டிசம்பர் 2026</p></div><a class="competition-register" href="https://forms.gle/RNwrmTrSTi3Dr9Lk9" target="_blank" rel="noopener noreferrer" data-en="Register now" data-ta="பதிவு செய்யுங்கள்">பதிவு செய்யுங்கள்</a><p class="registration-note" data-en="Full rules in the registration form." data-ta="முழு விதிமுறைகள் பதிவுப் படிவத்தில் உள்ளன.">முழு விதிமுறைகள் பதிவுப் படிவத்தில் உள்ளன.</p><button type="button" class="poster-back-button" data-en="← Go back" data-ta="← திரும்புக">← திரும்புக</button></div></div></div></div><p class="poster-hint" data-en="Tap the poster for details &amp; registration" data-ta="விவரங்கள் மற்றும் பதிவுக்கு சுவரொட்டியைத் தொடவும்">விவரங்கள் மற்றும் பதிவுக்கு சுவரொட்டியைத் தொடவும்</p></article></div></div></section>
+        <section class="events-section">
+            <div class="events-inner">
+                <div class="section-label" data-en="Upcoming Events" data-ta="வரவிருக்கும் நிகழ்வுகள்">வரவிருக்கும் நிகழ்வுகள்</div>
+                <h2 class="events-heading" data-en="A grand celebration awaits." data-ta="ஒரு பெருவிழா காத்திருக்கிறது.">ஒரு பெருவிழா காத்திருக்கிறது.</h2>
+                <p class="events-description" data-en="The festivities are taking shape." data-ta="கொண்டாட்டத்திற்கான ஏற்பாடுகள் நடைபெற்று வருகின்றன.">கொண்டாட்டத்திற்கான ஏற்பாடுகள் நடைபெற்று வருகின்றன.</p>
+                <div class="no-events-card pongal-event-card" id="pongalCard">
+                    <svg class="pongal-card-art" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#pg-scene"/></svg>
+                    <div class="pg-card-shimmer" aria-hidden="true"></div>
+                    <div class="pg-card-glints" aria-hidden="true"><i style="--x:49.6%;--y:46.6%;--delay:-7.69s;--size:2.0px"></i><i style="--x:65.1%;--y:82.3%;--delay:-6.37s;--size:1.7px"></i><i style="--x:75.0%;--y:31.4%;--delay:-2.44s;--size:1.5px"></i><i style="--x:78.3%;--y:33.5%;--delay:-5.81s;--size:2.8px"></i><i style="--x:92.7%;--y:78.5%;--delay:-4.48s;--size:1.8px"></i><i style="--x:82.2%;--y:36.3%;--delay:-5.10s;--size:1.8px"></i><i style="--x:67.6%;--y:22.3%;--delay:-1.63s;--size:2.1px"></i><i style="--x:82.3%;--y:34.5%;--delay:-1.23s;--size:2.8px"></i><i style="--x:89.9%;--y:78.7%;--delay:-7.32s;--size:2.3px"></i><i style="--x:71.3%;--y:31.2%;--delay:-0.02s;--size:2.1px"></i><i style="--x:73.5%;--y:70.5%;--delay:-5.67s;--size:1.5px"></i><i style="--x:85.8%;--y:58.6%;--delay:-1.97s;--size:2.3px"></i><i style="--x:47.5%;--y:27.6%;--delay:-7.52s;--size:1.9px"></i><i style="--x:76.8%;--y:50.1%;--delay:-7.10s;--size:1.5px"></i><i style="--x:76.6%;--y:58.4%;--delay:-5.17s;--size:1.4px"></i><i style="--x:45.5%;--y:59.9%;--delay:-2.85s;--size:2.3px"></i></div>
+                    <svg class="pg-card-edge" viewBox="0 0 1000 320" preserveAspectRatio="none" aria-hidden="true">
+                        <rect class="pg-edge-base" x="2" y="2" width="996" height="316" rx="4" pathLength="100"/>
+                        <rect class="pg-edge-travel" x="2" y="2" width="996" height="316" rx="4" pathLength="100"/>
+                    </svg>
+                    <div class="no-events-content">
+                        <div class="no-events-label" data-en="January 2027 · Coming Soon" data-ta="ஜனவரி 2027 · விரைவில்">ஜனவரி 2027 · விரைவில்</div>
+                        <h3 id="pongalCardTitle" data-en="Pongal Celebration 2027" data-ta="பொங்கல் பெருவிழா 2027">பொங்கல் பெருவிழா 2027</h3>
+                        <p class="no-events-description" data-en="Something extraordinary is cooking." data-ta="ஒரு மாபெரும் கொண்டாட்டம் தயாராகிறது.">ஒரு மாபெரும் கொண்டாட்டம் தயாராகிறது.</p>
+                        <div class="pongal-card-cta" aria-hidden="true"><span data-en="Discover what's coming" data-ta="என்ன வரப்போகிறது?">என்ன வரப்போகிறது?</span><span class="pongal-arrow">→</span></div>
+                    </div>
+                    <button type="button" class="pongal-open" id="pongalOpen" aria-haspopup="dialog" aria-controls="pongalDialog" aria-labelledby="pongalCardTitle"></button>
+                </div>
+            </div>
+        </section>
 
 
+
+        <!-- =====================================================
+             PAST EVENTS ARCHIVE
+        ====================================================== -->
+
+        <section class="archive-section">
+
+            <div class="events-inner">
+
+
+                <div
+                    class="section-label"
+                    data-en="Past Events · Archive"
+                    data-ta="கடந்த நிகழ்வுகள் · காப்பகம்"
+                >
+                    கடந்த நிகழ்வுகள் · காப்பகம்
+                </div>
+
+
+                <h2
+                    class="archive-heading"
+                    data-en="What has already happened."
+                    data-ta="ஏற்கனவே நிகழ்ந்தவை."
+                >
+                    ஏற்கனவே நிகழ்ந்தவை.
+                </h2>
+
+
+                <p
+                    class="archive-description"
+                    data-en="A growing record of the events and moments that shaped Thendral Tamizh Mandram during the 2026—27 term."
+                    data-ta="2026—27 காலகட்டத்தில் தென்றல் தமிழ்மன்றத்தின் பயணத்தை உருவாக்கிய நிகழ்வுகள் மற்றும் தருணங்களின் பதிவுகள்."
+                >
+                    2026—27 காலகட்டத்தில் தென்றல் தமிழ்மன்றத்தின்
+                    பயணத்தை உருவாக்கிய நிகழ்வுகள் மற்றும்
+                    தருணங்களின் பதிவுகள்.
+                </p>
+
+
+
+                <div class="archive-card-wrap">
+
+
+                    <article class="archive-card">
+
+
+                        <div class="archive-card-content">
+
+
+                            <div
+                                class="archive-label"
+                                data-en="2026—27 · Archive"
+                                data-ta="2026—27 · காப்பகம்"
+                            >
+                                2026—27 · காப்பகம்
+                            </div>
+
+
+                            <h3
+                                data-en="Past Events"
+                                data-ta="கடந்த நிகழ்வுகள்"
+                            >
+                                கடந்த நிகழ்வுகள்
+                            </h3>
+
+
+                            <p
+                                class="archive-card-description"
+                                data-en="Explore the events conducted during the 2026—27 term, preserved as part of the journey of Thendral Tamizh Mandram."
+                                data-ta="2026—27 காலகட்டத்தில் நடைபெற்ற தென்றல் தமிழ்மன்றத்தின் நிகழ்வுகளை அதன் பயணத்தின் ஒரு பகுதியாக இங்கே காணலாம்."
+                            >
+                                2026—27 காலகட்டத்தில் நடைபெற்ற
+                                தென்றல் தமிழ்மன்றத்தின் நிகழ்வுகளை
+                                அதன் பயணத்தின் ஒரு பகுதியாக
+                                இங்கே காணலாம்.
+                            </p>
+
+
+                        </div>
+
+
+                        <div class="archive-card-bottom">
+
+
+                            <div
+                                class="archive-type"
+                                data-en="2026—27"
+                                data-ta="2026—27"
+                            >
+                                2026—27
+                            </div>
+
+
+                            <a
+                                href="/past"
+                                class="archive-link"
+                                data-en="View Archive"
+                                data-ta="காப்பகத்தைப் பார்க்க"
+                            >
+                                காப்பகத்தைப் பார்க்க
+                            </a>
+
+
+                        </div>
+
+
+                    </article>
+
+
+                </div>
+
+
+            </div>
+
+        </section>
 
 
     </main>
@@ -2350,6 +3351,55 @@
         </div>
 
     </footer>
+
+    <!-- Pongal 2027 / bilingual immersive teaser -->
+    <dialog id="pongalDialog" class="pongal-dialog" aria-labelledby="pongalTitle">
+        <button class="pongal-close" id="pongalClose" type="button" aria-label="Close Pongal teaser / மூடு" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+        <div class="pongal-scroll">
+            <div class="pongal-stage">
+                <svg class="pongal-poster-art pongal-landscape" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><use href="#pg-landscape-frame"/></svg>
+                <svg class="pongal-poster-art pongal-portrait" viewBox="0 0 600 900" preserveAspectRatio="none" aria-hidden="true"><use href="#pg-portrait-frame"/></svg>
+                <svg class="pg-poster-trace" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><rect x="17" y="17" width="966" height="966" rx="2" pathLength="100"/></svg>
+                <div class="pg-poster-wash" aria-hidden="true"></div>
+                <div class="pongal-poster-copy">
+                    <div class="pongal-credit pg-enter">
+                        <span lang="ta">தென்றல் தமிழ்மன்றம் வழங்கும்</span>
+                        <span lang="en">THENDRAL TAMIZH MANDRAM PRESENTS</span>
+                    </div>
+                    <div class="pongal-rule pg-enter" aria-hidden="true"><span></span><i></i><span></span></div>
+                    <h1 id="pongalTitle" class="pongal-title">
+                        <span class="pongal-title-ta pg-enter" lang="ta">பொங்கல் பெருவிழா</span>
+                        <span class="pongal-title-en pg-enter" lang="en">PONGAL CELEBRATION</span>
+                        <span class="pongal-year pg-enter">2027</span>
+                    </h1>
+                    <div class="pongal-cooking pg-enter">
+                        <span lang="en">We're cooking.</span>
+                        <span lang="ta">இன்னும் தயாராகிறது...</span>
+                    </div>
+                    <div class="pongal-counter pg-enter" role="img" aria-label="A playful fictional countdown, not the actual release time">
+                        <div class="pongal-counter-grid" aria-hidden="true">
+                            <div><span id="pgHours" class="pg-number"><span class="pg-wheel"><span class="pg-reel"><span class="pg-digit">&nbsp;</span></span></span><span class="pg-wheel"><span class="pg-reel"><span class="pg-digit">2</span></span></span><span class="pg-wheel"><span class="pg-reel"><span class="pg-digit">4</span></span></span></span><small>HOURS</small></div><b>:</b>
+                            <div><span id="pgMinutes" class="pg-number"><span class="pg-wheel"><span class="pg-reel"><span class="pg-digit">0</span></span></span><span class="pg-wheel"><span class="pg-reel"><span class="pg-digit">0</span></span></span></span><small>MINUTES</small></div><b>:</b>
+                            <div><span id="pgSeconds" class="pg-number"><span class="pg-wheel"><span class="pg-reel"><span class="pg-digit">0</span></span></span><span class="pg-wheel"><span class="pg-reel"><span class="pg-digit">0</span></span></span></span><small>SECONDS</small></div>
+                        </div>
+                    </div>
+                    <div class="pongal-reveal pg-enter">
+                        <span lang="en">REVEALING SOON</span>
+                        <span lang="ta">விரைவில் வெளியாகும்</span>
+                    </div>
+                </div>
+                <div class="pongal-ground" aria-hidden="true">
+                    <svg class="pg-ground-pot" viewBox="0 0 300 365" preserveAspectRatio="xMidYMax meet">
+                        <g transform="translate(150 222)">
+                            <g class="pg-pot-steam"><use href="#pg-steam" transform="translate(0 -144) scale(.78 .48)"/></g>
+                            <use href="#pg-pot"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
 
 
 
@@ -2865,20 +3915,188 @@
 
 
 
-<script>
-document.querySelectorAll('.poster-card').forEach(card => {
- const front=card.querySelector('.poster-front'), back=card.querySelector('.poster-back'), close=card.querySelector('.poster-back-button');
- function flip(open) {
-  card.classList.toggle('is-flipped',open);
-  front.setAttribute('aria-expanded',String(open));
-  front.inert=open; back.inert=!open;
-  front.setAttribute('aria-hidden',String(open)); back.setAttribute('aria-hidden',String(!open));
-  (open?close:front).focus({preventScroll:true});
- }
- front.addEventListener('click',()=>flip(true)); close.addEventListener('click',()=>flip(false));
- card.addEventListener('keydown',e=>{if(e.key==='Escape'&&card.classList.contains('is-flipped')) flip(false);});
-});
-</script>
+    <script>
+    (() => {
+        const card = document.getElementById('pongalCard');
+        const open = document.getElementById('pongalOpen');
+        const dialog = document.getElementById('pongalDialog');
+        const close = document.getElementById('pongalClose');
+        const scroller = dialog.querySelector('.pongal-scroll');
+        const wheels = [...dialog.querySelectorAll('.pg-wheel')].map(wheel => ({
+            reel:wheel.querySelector('.pg-reel'), value:'', animation:null, token:0
+        }));
+        const motion = matchMedia('(prefers-reduced-motion: reduce)');
+        const CYCLE = 27000;
+        // Authentic countdown stretches punctuated by intentional nonsense.
+        // 'spin' occupies exactly one second, then the next frame starts counting again.
+        const phases = [
+            {at:0,   mode:'count',value:[24,0,0]},
+            {at:3,   mode:'spin', value:[0,0,0]},
+            {at:4,   mode:'hold', value:[0,0,0]},
+            {at:5,   mode:'spin', value:[150,0,0]},
+            {at:6,   mode:'count',value:[150,0,0]},
+            {at:9,   mode:'spin', value:[3,14,59]},
+            {at:10,  mode:'count',value:[3,14,59]},
+            {at:13,  mode:'spin', value:[0,0,3]},
+            {at:14,  mode:'count',value:[0,0,3]},
+            {at:18,  mode:'spin', value:[99,99,99]},
+            {at:19,  mode:'count',value:[99,99,99]},
+            {at:22,  mode:'spin', value:[419,68,1]},
+            {at:23,  mode:'count',value:[419,68,1]},
+            {at:26,  mode:'spin', value:[24,0,0]}
+        ];
+        let started=0, timer=0, startTimer=0, launchTimer=0, lastKey='', closing=false, opening=false;
+        let previousOverflow='', transition=null;
+        function decrement(value, seconds) {
+            let [h,m,s]=value;
+            // Intentionally preserve invalid fields (99 minutes etc.) rather than normalizing them.
+            for(let i=0;i<seconds;i++) {
+                if(h===0 && m===0 && s===0) break;
+                if(s>0) s--;
+                else { s=59; if(m>0) m--; else {m=59;h=Math.max(0,h-1);} }
+            }
+            return [h,m,s];
+        }
+        function digitsFor([h,m,s]) {
+            const hours=String(h).padStart(2,'0').padStart(3,' ');
+            return (hours+String(m).padStart(2,'0')+String(s).padStart(2,'0')).split('');
+        }
+        function putDigits(reel, chars) {
+            const elements=chars.map(ch=>{
+                const digit=document.createElement('span');
+                digit.className='pg-digit';
+                digit.textContent=ch===' ' ? '\u00a0' : ch;
+                return digit;
+            });
+            reel.replaceChildren(...elements);
+            reel.style.transform='translateY(0)';
+        }
+        function stopWheel(w) {
+            w.token++;
+            if(w.animation){ w.animation.cancel();w.animation=null; }
+        }
+        function settle(w,target) {
+            stopWheel(w);w.value=target;putDigits(w.reel,[target]);
+        }
+        function roll(w,target,mode,index,remaining=1000) {
+            if(mode!=='spin' && w.value===target) return;
+            if(motion.matches || !w.reel.animate || mode==='instant' || remaining<90) {
+                settle(w,target);return;
+            }
+            const old=w.value || ' ';
+            stopWheel(w);
+            w.value=target;
+            const token=w.token;
+            let chars,offset,duration,easing;
+            if(mode==='spin') {
+                // Independent wheels use different directions, revolution counts and stopping times.
+                const direction=index%3===1 ? -1 : 1;
+                const oldNum=old===' ' ? (index*3)%10 : Number(old);
+                const endNum=target===' ' ? (index*7+3)%10 : Number(target);
+                const align=(direction*(endNum-oldNum)+10)%10;
+                const steps=10*(1+(index%3))+align;
+                const sequence=[old];
+                for(let i=1;i<=steps;i++) sequence.push(String((oldNum+i*direction+1000)%10));
+                sequence[sequence.length-1]=target;
+                const reverse=direction<0;
+                chars=reverse?sequence.slice().reverse():sequence;
+                offset=sequence.length-1;
+                duration=Math.min(remaining-10,630+index*48);
+                easing='cubic-bezier(.10,.53,.15,1)';
+                putDigits(w.reel,chars);
+                const from=reverse ? -offset*1.12 : 0;
+                const to=reverse ? 0 : -offset*1.12;
+                w.animation=w.reel.animate([{transform:'translateY('+from+'em)'},{transform:'translateY('+to+'em)'}],{duration,easing,fill:'forwards'});
+            } else {
+                // On ordinary ticks only changed numbers roll down one position.
+                chars=[target,old];putDigits(w.reel,chars);
+                w.animation=w.reel.animate([{transform:'translateY(-1.12em)'},{transform:'translateY(0)'}],{duration:270,easing:'cubic-bezier(.2,.68,.22,1)',fill:'forwards'});
+            }
+            const animation=w.animation;
+            animation.finished.then(()=>{
+                if(w.token!==token)return;
+                putDigits(w.reel,[target]);animation.cancel();w.animation=null;
+            }).catch(()=>{});
+        }
+        function update(value,mode,remaining) {
+            digitsFor(value).forEach((target,i)=>roll(wheels[i],target,mode,i,remaining));
+        }
+        function resetCountdown() {
+            lastKey='';update([24,0,0],'instant',0);
+        }
+        function tick() {
+            if (!dialog.open || closing) return;
+            const elapsed=Math.max(0,performance.now()-started);
+            const cycle=Math.floor(elapsed/CYCLE);
+            const seconds=(elapsed%CYCLE)/1000;
+            let index=0;
+            for(let i=1;i<phases.length;i++) if(seconds>=phases[i].at) index=i;
+            const phase=phases[index];
+            const offset=Math.floor(seconds-phase.at);
+            const key=cycle+':'+index+':'+(phase.mode==='count'?offset:0);
+            if(key===lastKey) return;
+            lastKey=key;
+            const value=phase.mode==='count'?decrement(phase.value,offset):phase.value;
+            update(value,phase.mode==='spin'?'spin':'normal',phase.mode==='spin'?1000-(seconds-phase.at)*1000:1000);
+        }
+        function cardInset() {
+            const r=card.getBoundingClientRect(), w=window.innerWidth,h=window.innerHeight;
+            const top=Math.min(h-1,Math.max(0,r.top)), right=Math.min(w-1,Math.max(0,w-r.right));
+            const bottom=Math.min(h-top-1,Math.max(0,h-r.bottom)), left=Math.min(w-right-1,Math.max(0,r.left));
+            return 'inset('+top+'px '+right+'px '+bottom+'px '+left+'px round 5px)';
+        }
+        function show() {
+            if(dialog.open || opening) return;
+            opening=true;closing=false;
+            card.classList.add('is-revealing');
+            launchTimer=setTimeout(()=>{
+                const inset=cardInset();
+                previousOverflow=document.body.style.overflow;
+                document.body.style.overflow='hidden';
+                resetCountdown();
+                dialog.classList.add('is-opening');
+                dialog.showModal();
+                scroller.scrollTop=0;
+                opening=false;
+                if(!motion.matches && dialog.animate) {
+                    transition=dialog.animate([{clipPath:inset},{clipPath:'inset(0px round 0px)'}],{duration:760,easing:'cubic-bezier(.2,.76,.2,1)'});
+                    transition.finished.catch(()=>{});
+                }
+                startTimer=setTimeout(()=>{
+                    if(!dialog.open || closing)return;
+                    started=performance.now();tick();timer=setInterval(tick,50);
+                },motion.matches?0:2500);
+            },motion.matches?0:180);
+        }
+        async function hide() {
+            if(!dialog.open || closing)return;
+            closing=true;
+            clearInterval(timer);clearTimeout(startTimer);clearTimeout(launchTimer);
+            // Freeze each reel in its settled position before shrinking.
+            wheels.forEach(w=>settle(w,w.value || ' '));
+            if(transition)transition.cancel();
+            if(!motion.matches && dialog.animate) {
+                transition=dialog.animate([{clipPath:'inset(0px round 0px)',opacity:1},{clipPath:cardInset(),opacity:.82}],{duration:480,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'});
+                try{await transition.finished;}catch{}
+            }
+            dialog.close();
+        }
+        open.addEventListener('click',show);
+        close.addEventListener('click',hide);
+        dialog.addEventListener('cancel',event=>{event.preventDefault();hide();});
+        dialog.addEventListener('close',()=>{
+            clearInterval(timer); clearTimeout(startTimer);clearTimeout(launchTimer);
+            wheels.forEach(w=>settle(w,w.value || ' '));
+            if(transition){transition.cancel();transition=null;}
+            document.body.style.overflow=previousOverflow;
+            dialog.classList.remove('is-opening');card.classList.remove('is-revealing');
+            closing=false;opening=false;
+            open.focus({preventScroll:true});
+        });
+        // No carousel state is retained when reopened.
+    })();
+    </script>
+
 </body>
 
 </html>
