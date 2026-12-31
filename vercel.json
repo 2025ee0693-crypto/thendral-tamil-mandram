@@ -7,7 +7,7 @@
     },
     {
       "source": "/events",
-      "destination": "/noevents.html"
+      "destination": "/events.html"
     },
     {
       "source": "/us",
